@@ -1,0 +1,111 @@
+import type { TrainerConfig } from "../types"
+
+export const wortwiederholungConfig: TrainerConfig = {
+  id: "wortwiederholung",
+  name: "Wortwiederholung",
+  description: "Synonyme finden & Wiederholungen vermeiden",
+  color: "orange",
+  exerciseType: "fill-gap",
+  categories: [
+    {
+      id: "synonym-easy",
+      name: "Synonyme finden",
+      description: "Ersetze häufig wiederholte Wörter durch passende Synonyme",
+      icon: "✏️",
+      exerciseCount: 5,
+      goodExample: "Das Essen war köstlich / schmackhaft / vorzüglich.",
+      badExample: "Das Essen war gut. Der Film war gut. Alles war gut.",
+      explanation: {
+        title: "Wortwiederholungen vermeiden",
+        text: "Guter Stil bedeutet Abwechslung. Wenn du ein Wort mehrfach verwendest, wird der Text langweilig. Finde passende Synonyme!",
+        goodExample: "Das Essen war köstlich, der Film war fesselnd.",
+        badExample: "Das Essen war gut, der Film war gut.",
+      },
+    },
+    {
+      id: "satz-rewrite",
+      name: "Sätze umschreiben",
+      description: "Schreibe Sätze um, um Wiederholungen zu vermeiden",
+      icon: "🔄",
+      exerciseCount: 3,
+      goodExample: "Ich besuche die Schule. Dann fahre ich zum Sport.",
+      badExample: "Ich gehe in die Schule. Dann gehe ich zum Sport.",
+      explanation: {
+        title: "Abwechslung im Satzbau",
+        text: "Wenn ein Wort in mehreren Sätzen hintereinander vorkommt, wirkt der Text monoton. Verwende verschiedene Verben und Formulierungen.",
+        goodExample: "Ich besuche die Schule. Anschließend fahre ich zum Training.",
+        badExample: "Ich gehe zur Schule. Dann gehe ich zum Sport. Danach gehe ich heim.",
+      },
+    },
+    {
+      id: "text-advanced",
+      name: "Texte verbessern",
+      description: "Verbessere längere Texte mit mehreren Wiederholungen",
+      icon: "📝",
+      exerciseCount: 2,
+      goodExample: "Verschiedene Probleme existieren. Lösungen bestehen jedoch auch.",
+      badExample: "Es gibt Probleme. Es gibt Lösungen. Es gibt Meinungen.",
+      explanation: {
+        title: "Floskeln ersetzen",
+        text: 'Phrasen wie "Es gibt" oder "Ich finde" werden schnell langweilig. Variiere mit: existieren, bestehen, meiner Ansicht nach, etc.',
+        goodExample: "Mehrere Probleme bestehen. Lösungsansätze sind vorhanden.",
+        badExample: "Es gibt viele Probleme. Es gibt auch Lösungen.",
+      },
+    },
+  ],
+}
+
+export const satzvariationenConfig: TrainerConfig = {
+  id: "satzvariationen",
+  name: "Satzvariationen",
+  description: "Dass-Sätze, Satzanfänge & Satzbau variieren",
+  color: "purple",
+  exerciseType: "rewrite",
+  categories: [
+    {
+      id: "dass-saetze",
+      name: "Dass-Sätze umwandeln",
+      description: 'Formuliere Sätze ohne "dass" um',
+      icon: "🔀",
+      exerciseCount: 4,
+      goodExample: "Ich glaube, er hat recht.",
+      badExample: "Ich glaube, dass er recht hat.",
+      explanation: {
+        title: "Dass-Sätze vermeiden",
+        text: 'Zu viele "dass"-Konstruktionen machen Texte schwerfällig. Oft kann man "dass" weglassen oder anders formulieren.',
+        goodExample: "Pünktlichkeit ist wichtig. / Hoffentlich wird das Wetter schön.",
+        badExample: "Es ist wichtig, dass wir pünktlich sind. Ich hoffe, dass das Wetter schön wird.",
+      },
+    },
+    {
+      id: "satzanfaenge",
+      name: "Satzanfänge variieren",
+      description: 'Vermeide monotone Satzanfänge wie "Ich...", "Er..."',
+      icon: "📖",
+      exerciseCount: 3,
+      goodExample: "Im Park sah ich einen Hund. Dann setzte ich mich.",
+      badExample: "Ich ging in den Park. Ich sah einen Hund. Ich setzte mich.",
+      explanation: {
+        title: "Abwechslungsreiche Satzanfänge",
+        text: 'Wenn alle Sätze gleich beginnen (z.B. mit "Ich"), wird der Text monoton. Beginne mit Ort, Zeit oder stelle das Objekt voran.',
+        goodExample: "Im Garten spielten Kinder. Lachend rannten sie umher.",
+        badExample: "Die Kinder spielten. Die Kinder lachten. Die Kinder rannten.",
+      },
+    },
+    {
+      id: "und-ketten",
+      name: "Und-Ketten auflösen",
+      description: "Ersetze monotone und-Verkettungen durch besseren Satzbau",
+      icon: "⛓️",
+      exerciseCount: 2,
+      goodExample: "Nach Hause gekommen, machte er Licht. Er setzte sich aufs Sofa.",
+      badExample: "Er kam und er machte Licht an und er setzte sich.",
+      explanation: {
+        title: "Hauptsatz-Ketten auflösen",
+        text: 'Endlose "und-und-und"-Ketten sind ermüdend. Teile sie in mehrere Sätze auf oder nutze Partizipien und andere Konjunktionen.',
+        goodExample: "Da die Umwelt wichtig ist, müssen wir sie schützen.",
+        badExample: "Die Umwelt ist wichtig und wir müssen sie schützen und jeder kann helfen.",
+      },
+    },
+  ],
+}

@@ -1,0 +1,123 @@
+import type { Exercise } from "../types"
+
+export const satzvariationenExercises: Exercise[] = [
+  // DASS-SÄTZE UMWANDELN
+  {
+    id: "sv-1",
+    type: "rewrite",
+    difficulty: "easy",
+    category: "dass-saetze",
+    originalSentence: "Ich glaube, dass er recht hat.",
+    correctAnswer: "Ich glaube, er hat recht.",
+    acceptableAnswers: ["Meiner Meinung nach hat er recht.", "Er dürfte recht haben."],
+    hint: 'Lass "dass" einfach weg oder formuliere komplett um.',
+    rule: 'Nach "glauben", "meinen", "denken" kann man "dass" oft weglassen.',
+    ruleShort: '"dass" weglassen',
+  },
+  {
+    id: "sv-2",
+    type: "rewrite",
+    difficulty: "easy",
+    category: "dass-saetze",
+    originalSentence: "Es ist wichtig, dass wir pünktlich sind.",
+    correctAnswer: "Pünktlichkeit ist wichtig.",
+    acceptableAnswers: ["Wir müssen pünktlich sein.", "Pünktlich zu sein ist wichtig."],
+    hint: "Mach aus dem Nebensatz einen Hauptsatz oder ein Nomen.",
+    rule: '"Es ist wichtig, dass..." → Nominalisierung oder direkter Hauptsatz',
+    ruleShort: "Nominalisierung nutzen",
+  },
+  {
+    id: "sv-3",
+    type: "rewrite",
+    difficulty: "medium",
+    category: "dass-saetze",
+    originalSentence: "Der Lehrer sagte, dass wir die Hausaufgaben machen sollen.",
+    correctAnswer: "Der Lehrer forderte uns auf, die Hausaufgaben zu machen.",
+    acceptableAnswers: ["Laut dem Lehrer sollen wir die Hausaufgaben machen."],
+    hint: 'Verwende indirekte Rede oder Infinitiv mit "zu".',
+    rule: "Dass-Sätze nach Verben des Sagens → Infinitivkonstruktion oder Zitat",
+    ruleShort: "Infinitiv mit zu",
+  },
+  {
+    id: "sv-4",
+    type: "rewrite",
+    difficulty: "medium",
+    category: "dass-saetze",
+    originalSentence: "Ich hoffe, dass das Wetter morgen schön wird.",
+    correctAnswer: "Hoffentlich wird das Wetter morgen schön.",
+    acceptableAnswers: ["Ich hoffe auf schönes Wetter morgen."],
+    hint: 'Adverbien wie "hoffentlich" können helfen.',
+    rule: '"Ich hoffe, dass..." → "Hoffentlich..." oder Präposition',
+    ruleShort: '"Hoffentlich..." nutzen',
+  },
+
+  // SATZANFÄNGE VARIIEREN
+  {
+    id: "sv-5",
+    type: "rewrite",
+    difficulty: "easy",
+    category: "satzanfaenge",
+    originalSentence: "Ich ging in den Park. Ich sah einen Hund. Ich setzte mich auf eine Bank.",
+    correctAnswer: "Im Park sah ich einen Hund. Dann setzte ich mich auf eine Bank.",
+    acceptableAnswers: ["Einen Hund sah ich im Park. Dort setzte ich mich auf eine Bank."],
+    hint: "Beginne mit Ort, Zeit, oder stelle das Objekt voran.",
+    rule: "Satzanfänge variieren: Ort (Im Park...), Zeit (Dann...), Objekt voran (Einen Hund sah ich...)",
+    ruleShort: "Mit Ort/Zeit beginnen",
+  },
+  {
+    id: "sv-6",
+    type: "rewrite",
+    difficulty: "medium",
+    category: "satzanfaenge",
+    originalSentence: "Er machte die Tür auf. Er ging hinein. Er sah sich um. Er setzte sich.",
+    correctAnswer: "Die Tür öffnend ging er hinein. Nach einem Blick umher setzte er sich.",
+    acceptableAnswers: ["Nachdem er die Tür geöffnet hatte, ging er hinein. Im Zimmer angekommen setzte er sich."],
+    hint: "Verbinde Sätze oder beginne mit Partizip/Adverb.",
+    rule: "Sätze verbinden, Partizipialkonstruktionen nutzen, Satzglieder umstellen",
+    ruleShort: "Partizipien nutzen",
+  },
+  {
+    id: "sv-7",
+    type: "rewrite",
+    difficulty: "hard",
+    category: "satzanfaenge",
+    originalSentence: "Zuerst machte ich Frühstück. Zuerst las ich die Zeitung. Zuerst duschte ich mich.",
+    correctAnswer: "Zuerst duschte ich mich. Dann machte ich Frühstück. Anschließend las ich die Zeitung.",
+    acceptableAnswers: ["Zuerst duschte ich. Danach machte ich Frühstück. Schließlich las ich die Zeitung."],
+    hint: 'Nur EINES kann "zuerst" sein! Verwende: dann, anschließend, danach...',
+    rule: "Zeitliche Abfolge: zuerst, dann, anschließend, danach, schließlich",
+    ruleShort: "Zeitfolge beachten",
+  },
+
+  // HAUPTSATZ-KETTEN AUFLÖSEN
+  {
+    id: "sv-8",
+    type: "rewrite",
+    difficulty: "medium",
+    category: "und-ketten",
+    originalSentence:
+      "Er kam nach Hause und er machte das Licht an und er setzte sich aufs Sofa und er schaltete den Fernseher ein.",
+    correctAnswer:
+      "Nach Hause gekommen, machte er das Licht an. Er setzte sich aufs Sofa und schaltete den Fernseher ein.",
+    acceptableAnswers: ["Er kam nach Hause und machte Licht. Dann setzte er sich aufs Sofa, um fernzusehen."],
+    hint: "Teile in mehrere Sätze auf oder verwende Partizipien.",
+    rule: "Und-Ketten auflösen: Sätze trennen, Partizipien, verschiedene Konjunktionen",
+    ruleShort: "Sätze trennen",
+  },
+  {
+    id: "sv-9",
+    type: "rewrite",
+    difficulty: "hard",
+    category: "und-ketten",
+    originalSentence:
+      "Die Umwelt ist wichtig und wir müssen sie schützen und jeder kann etwas tun und zusammen schaffen wir das.",
+    correctAnswer:
+      "Die Umwelt ist wichtig, daher müssen wir sie schützen. Weil jeder etwas tun kann, schaffen wir das zusammen.",
+    acceptableAnswers: [
+      "Da die Umwelt wichtig ist, müssen wir sie schützen. Jeder kann etwas beitragen, deshalb schaffen wir es gemeinsam.",
+    ],
+    hint: "Nutze verschiedene Konjunktionen: weil, daher, denn, wenn...",
+    rule: "Kausale Verknüpfungen: weil, da, daher, deshalb, denn, folglich",
+    ruleShort: "Kausale Konjunktionen",
+  },
+]

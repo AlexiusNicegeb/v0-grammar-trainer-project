@@ -1,0 +1,6 @@
+export { WordClickExercise } from "./word-click-exercise"
+export { MultipleChoiceExercise } from "./multiple-choice-exercise"
+export { FillGapExercise } from "./fill-gap-exercise"
+export { RewriteExercise } from "./rewrite-exercise"
+export { SynonymReplaceExercise } from "./synonym-replace-exercise"
+export { ExerciseRenderer } from "./exercise-renderer"
