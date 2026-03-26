@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { ArrowLeft, ChevronRight, ExternalLink, Check } from "lucide-react"
+import { ArrowLeft, ChevronRight, ExternalLink } from "lucide-react"
 import { Eduard } from "@/components/leserbrief/eduard"
 import { maturaAufgaben } from "@/lib/leserbrief/data"
 import { cn } from "@/lib/utils"
@@ -48,7 +48,6 @@ export default function Maturatext() {
             >
               <span className="text-sm font-medium text-slate-900">{aufgabe.label.split(" ")[0]}</span>
               <span className="text-xs text-slate-500">{aufgabe.label.split(" ")[1]}</span>
-              {aufgabe.done && <Check className="w-4 h-4 text-emerald-500 mt-1" />}
             </button>
           ))}
         </div>
@@ -80,22 +79,39 @@ export default function Maturatext() {
         <hr className="border-slate-200 mb-6" />
 
         {/* Arbeitsaufträge */}
-        <p className="text-sm font-medium text-slate-700 mb-3">Arbeitsaufträge üben:</p>
+        <p className="text-sm font-medium text-slate-700 mb-3">Arbeitsaufträge:</p>
 
         <div className="space-y-3">
-          {selected.operatoren.map((op) => (
-            <Link key={op.id} href={`/textsorten/leserbrief/matura/${selected.id}/${op.id}`}>
-              <div className="flex items-center justify-between p-4 bg-white border border-slate-200 rounded-xl hover:border-sky-300 hover:shadow-sm transition-all">
-                <div>
-                  <p className="font-medium text-slate-900">
-                    {op.id.toUpperCase()}: {op.name}
-                  </p>
-                  <p className="text-sm text-slate-500">{op.beschreibung}</p>
+          {selected.operatoren.map((op, index) => {
+            const colors = {
+              a1: "bg-blue-100 text-blue-600",
+              a2: "bg-amber-100 text-amber-600",
+              a3: "bg-rose-100 text-rose-600",
+            }
+            const colorClass = colors[op.id as keyof typeof colors] || "bg-slate-100 text-slate-600"
+
+            return (
+              <Link key={op.id} href={`/textsorten/leserbrief/matura/${selected.id}/${op.id}`}>
+                <div className="flex items-center justify-between p-4 bg-white border border-slate-200 rounded-xl hover:border-sky-300 hover:shadow-sm transition-all">
+                  <div className="flex items-center gap-3">
+                    <div
+                      className={cn(
+                        "w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold",
+                        colorClass,
+                      )}
+                    >
+                      {op.id.toUpperCase()}
+                    </div>
+                    <div>
+                      <p className="font-medium text-slate-900">{op.name}</p>
+                      <p className="text-sm text-slate-500">{op.beschreibung}</p>
+                    </div>
+                  </div>
+                  <ChevronRight className="w-5 h-5 text-slate-400" />
                 </div>
-                <ChevronRight className="w-5 h-5 text-slate-400" />
-              </div>
-            </Link>
-          ))}
+              </Link>
+            )
+          })}
         </div>
       </div>
     </div>

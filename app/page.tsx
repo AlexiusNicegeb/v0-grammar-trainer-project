@@ -7,8 +7,6 @@ import { cn } from "@/lib/utils"
 import { SpaceBackground } from "@/components/ui/space-background"
 import { GlassCard } from "@/components/ui/glass-card"
 
-console.log("[v0] Dashboard loading...")
-
 const quests = [
   {
     id: "textsorten",
@@ -43,8 +41,6 @@ const quests = [
 ]
 
 export default function Dashboard() {
-  console.log("[v0] Dashboard rendering...")
-
   return (
     <SpaceBackground>
       <div className="relative z-10 max-w-5xl mx-auto px-6 py-12">
